@@ -1,0 +1,8 @@
+Algorithm,Type,Complexity,N_1000,N_10000,N_100000,N_1000000
+Merge Sort,Sorting,O(n log n),0,150,1,208,14,485,159,873
+Heap Sort,Sorting,O(n log n),0,208,1,649,21,222,270,893
+Selection Sort,Sorting,O(n²),1,046,91,377,8822,709,Timeout
+Quick Sort,Sorting,O(n log n),0,129,0,978,11,881,143,358
+Counting Sort,Sorting,O(n + k),22,496,23,764,21,609,37,831
+Exponential Search,Searching,O(log n),0,035,0,000,0,002,0,000
+Binary Search,Searching,O(log n),0,015,0,000,0,000,0,000
