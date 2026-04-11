@@ -29,8 +29,6 @@ AlgorithmBenchmark measures and compares the real-world execution time of common
 - Multiple runs with averaged results (3 repetitions for sorting, 1M iterations for searching)
 - 5-minute timeout protection per algorithm
 - Deterministic data generation (seeded RNG) for reproducible results
-- System info reporting (OS, CPU cores, memory, .NET version)
-- CSV export of benchmark results
 
 ## Project Structure
 
